@@ -1,0 +1,28 @@
+Hash Function Performance Report
+
+Table Size: 11 
+
+Hash Function: SDBMHash, Average Collision Rate: 0.909091
+------------------------------------------------------------------------------------------
+
+Hash Function: PolynomialHash, Average Collision Rate: 1
+------------------------------------------------------------------------------------------
+
+Hash Function: DJB2Hash, Average Collision Rate: 0.818182
+------------------------------------------------------------------------------------------
+
+Hash Function: CustomHash, Average Collision Rate: 0.727273
+------------------------------------------------------------------------------------------
+
+SDBMHash Function
+Source: https://www.cse.yorku.ca/~oz/hash.html
+
+PolynomialHash Function
+Source: https://www.cse.yorku.ca/~oz/hash.html
+
+DJB2Hash Function
+Source: https://www.cse.yorku.ca/~oz/hash.html
+
+CustomHash Function
+Source: Custom implementation
+

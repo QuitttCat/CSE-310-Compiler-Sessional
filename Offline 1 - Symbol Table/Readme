@@ -1,0 +1,17 @@
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main sample_input.txt outSDBMHash.txt SDBMHash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main sample_input.txt outPolynomialHash.txt PolynomialHash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main sample_input.txt outDJB2Hash.txt DJB2Hash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main sample_input.txt outCustomHash.txt CustomHash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main corner.txt cornerOutputSDBMHash.txt SDBMHash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main corner.txt cornerOutputPolynomialHash.txt PolynomialHash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main corner.txt cornerOutputDJB2Hash.txt DJB2Hash
+
+g++ -fsanitize=address 2105044_main.cpp -o 2105044_main && ./2105044_main corner.txt cornerOutputCustomHash.txt CustomHash
+
+g++ -fsanitize=address 2105044_report_generator.cpp -o 2105044_report_generator && ./2105044_report_generator 
